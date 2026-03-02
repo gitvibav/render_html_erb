@@ -77,7 +77,7 @@ bundle exec rake install
 
 ## Contributing
 
-Bug reports and pull requests are welcome on GitHub at https://github.com/[USERNAME]/render_html_erb.
+Bug reports and pull requests are welcome on GitHub at https://github.com/gitvibav/render_html_erb.
 
 ## License
 
